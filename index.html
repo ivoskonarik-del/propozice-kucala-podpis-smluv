@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Smlouvy k podpisu · náhled · sreality-cz.cz</title>
+<style>
+:root{--b:#003da5;--t:#1c2333;--s:#5b6676;--l:#e3e6ee;--o:#d4570b;--ok:#16a34a}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--t);background:#f4f6fa}
+a{color:var(--b)}h1{font-size:22px;margin:0}h2{font-size:18px;margin:0 0 12px}h3{font-size:16px;margin:0 0 8px}
+button,input,select,textarea{font:inherit;color:inherit}
+button,.tl{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 14px;border-radius:8px;border:1px solid var(--l);background:#fff;color:var(--t);cursor:pointer;text-decoration:none;line-height:1.4;min-height:40px}
+button.p,.tl.p{background:var(--b);color:#fff;border-color:var(--b)}button.o{background:var(--o);border-color:var(--o);color:#fff;font-weight:700}
+button:disabled{opacity:.45;cursor:not-allowed}
+.demo{background:#1c2333;color:#fff;font-size:14px}
+.demo .in{max-width:1100px;margin:0 auto;padding:10px 16px;display:flex;gap:10px 16px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.kroky{display:flex;gap:6px;flex-wrap:wrap}.kroky button{min-height:34px;padding:5px 12px;background:transparent;color:#cdd5e3;border-color:#3a4458;font-size:14px}
+.kroky button[aria-current]{background:#fff;color:var(--t);border-color:#fff;font-weight:700}
+.w{max-width:1100px;margin:0 auto;padding:24px 16px 48px}
+header.ah{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+nav.r{display:flex;gap:8px 14px;flex-wrap:wrap;font-size:15px}nav.r a{text-decoration:none}nav.r a[aria-current]{font-weight:700;color:var(--t)}
+.m{color:var(--s);font-size:14px}.k{background:#fff;border:1px solid var(--l);border-radius:12px;padding:16px;margin-bottom:12px}
+.z{padding:10px 14px;border-radius:8px;background:#e8f6ec;margin-bottom:16px}.z.inf{background:#eef3fc}
+.st{display:inline-block;padding:2px 9px;border-radius:99px;font-size:13px;font-weight:600;background:#e8eefc;color:var(--b);white-space:nowrap}
+.st.ceka{background:#fff1e6;color:#9a3d06}.st.ok{background:#e8f6ec;color:#11602f}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--l);vertical-align:top}th{font-size:13px;color:var(--s);font-weight:600}
+.lista{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.grid2{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:16px;align-items:start}
+label{display:grid;gap:4px;font-size:14px;font-weight:600;margin-bottom:12px}
+input,select{width:100%;padding:9px 10px;border:1px solid #cfd5df;border-radius:8px;background:#fff;font-weight:400;min-height:42px}
+.vypln{background:#fff8d6;border-radius:3px;padding:0 2px}
+.dok{background:#fff;border:1px solid var(--l);border-radius:12px;padding:28px 30px;font-family:Georgia,"Times New Roman",serif;font-size:15px;line-height:1.6}
+.dok h2{font-family:system-ui,-apple-system,sans-serif;text-align:center;font-size:18px;margin-bottom:4px}.dok .pod{text-align:center;color:var(--s);font-size:13px;margin:0 0 18px;font-family:system-ui,sans-serif}
+.dok h4{font-family:system-ui,sans-serif;font-size:14px;margin:16px 0 4px}.dok p{margin:0 0 8px}
+.strany{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:8px}.strany p{margin:0}
+.podpisy{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:26px;font-family:system-ui,sans-serif;font-size:13px}
+.podpisy .pp{min-height:110px;display:flex;flex-direction:column;justify-content:flex-end}.podpisy img{height:70px;width:auto;max-width:100%;display:block;object-fit:contain;object-position:left bottom;margin-bottom:4px}.podpisy .cara{border-top:1px solid #9aa4b2;padding-top:6px}
+.stopa{font-family:system-ui,sans-serif;font-size:12.5px;border:1px solid var(--l);border-radius:10px;padding:12px 14px;margin-top:22px;background:#f8fafc}
+.stopa dt{color:var(--s)}.stopa dl{display:grid;grid-template-columns:160px minmax(0,1fr);gap:4px 12px;margin:8px 0 0}.stopa dd{margin:0;overflow-wrap:anywhere}
+.hash{font-family:ui-monospace,Menlo,monospace;font-size:11.5px}
+.zamek{display:grid;gap:8px;margin:0;padding:0;list-style:none;font-size:14px}.zamek li{display:flex;gap:8px}.zamek li::before{content:"✓";color:var(--ok);font-weight:800}
+/* telefon */
+.tel-obal{display:flex;gap:32px;justify-content:center;align-items:flex-start;flex-wrap:wrap}
+.tel{width:390px;max-width:100%;height:780px;border:12px solid #111;border-radius:44px;background:#fff;overflow:hidden;position:relative;box-shadow:0 20px 50px rgba(20,30,50,.18);display:flex;flex-direction:column}
+.tel-top{padding:12px 16px 10px;border-bottom:1px solid var(--l);display:flex;align-items:center;gap:10px;flex:none}
+.tel-top img{height:22px}.tel-top b{font-size:14px}.tel-top span{font-size:12px;color:var(--s);display:block}
+.tel-obsah{flex:1;overflow-y:auto;padding:16px;-webkit-overflow-scrolling:touch}
+.tel-dole{flex:none;border-top:1px solid var(--l);padding:12px 16px;background:#fff}
+.tel .dok{padding:16px;font-size:14px;border-radius:10px}.tel .strany,.tel .podpisy{grid-template-columns:1fr}
+.plocha{border:2px dashed #b8c2d3;border-radius:12px;background:#fbfcfe;position:relative;touch-action:none}
+.plocha canvas{display:block;width:100%;height:170px;cursor:crosshair}
+.plocha .napoveda{position:absolute;inset:0;display:grid;place-items:center;color:#9aa4b2;font-size:14px;pointer-events:none}
+.mail{position:absolute;left:10px;right:10px;top:10px;background:#fff;border:1px solid var(--l);border-radius:14px;box-shadow:0 10px 30px rgba(20,30,50,.2);padding:12px 14px;font-size:13px;transform:translateY(-130%);transition:transform .35s ease;z-index:5}
+.mail.on{transform:none}.mail b{display:block}.mail .kod{font-size:22px;font-weight:800;letter-spacing:4px;color:var(--b)}
+.kodpole{font-size:24px;letter-spacing:8px;text-align:center;font-weight:700}
+.krok{font-size:12px;font-weight:700;color:var(--b);text-transform:uppercase;letter-spacing:.06em;margin:0 0 6px}
+.vedle{max-width:360px;font-size:15px}.vedle ol{padding-left:20px;margin:8px 0}.vedle li{margin-bottom:6px}
+.chk{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:14px}.chk input{width:20px;height:20px;min-height:0;margin-top:1px;flex:none}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);opacity:0;visibility:hidden;background:#1c2333;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;transition:transform .3s;z-index:20}
+.toast.on{transform:translate(-50%,0);opacity:1;visibility:visible}
+[hidden]{display:none!important}
+@media(max-width:860px){.grid2{grid-template-columns:1fr}.dok{padding:18px}.strany,.podpisy{grid-template-columns:1fr}.stopa dl{grid-template-columns:1fr}.tel{height:720px}.vedle{max-width:none}}
+@media print{.demo,.ah,.neti,.toast{display:none!important}body{background:#fff}.w{padding:0}.dok{border:0;padding:0}}
+</style>
+</head>
+<body>
+<div class="demo neti"><div class="in">
+<span><b>Náhled</b> · podpis smluv v administraci sreality-cz.cz · data jsou smyšlená, nic se neodesílá</span>
+<div class="kroky" role="tablist">
+<button data-v="admin" aria-current="true">1. Admin</button>
+<button data-v="klient">2. Klient na mobilu</button>
+<button data-v="hotovo">3. Podepsaná smlouva</button>
+</div></div></div>
+
+<!-- ============ 1. ADMIN ============ -->
+<main class="w" id="v-admin">
+<header class="ah"><div><h1>Smlouvy</h1><div class="m">Ladislav Kučala · podpis smluv online</div></div>
+<nav class="r" aria-label="Administrace"><a href="#" class="neaktivni">Poptávky</a><a href="#" class="neaktivni">Reality na portálu</a><a href="#" class="neaktivni">Vlastní nemovitosti</a><a href="#" class="neaktivni">Statistika hotelů</a><a href="#" aria-current="page">Smlouvy</a><a href="#" class="neaktivni">Texty webu</a></nav></header>
+
+<div id="a-seznam">
+<div class="lista"><div class="m">Všechny smlouvy na jednom místě, podepsané i ty, které čekají na klienta.</div><button class="p" id="nova">+ Nová smlouva</button></div>
+<div class="k" style="padding:6px 16px">
+<table><thead><tr><th>Smlouva</th><th>Klient</th><th>Nemovitost</th><th>Stav</th><th></th></tr></thead><tbody id="tab"></tbody></table>
+</div>
+<div class="k"><h3>Šablony smluv</h3><p class="m" style="margin:0 0 10px">Šablon může být libovolně mnoho. Stačí poslat smlouvu ve Wordu a my ji sem přidáme. Místa na jméno, adresu, cenu a další údaje se vyplní sama.</p>
+<div id="sablony" style="display:flex;gap:8px;flex-wrap:wrap"></div></div>
+</div>
+
+<div id="a-nova" hidden>
+<p><a href="#" id="zpet">← Všechny smlouvy</a></p>
+<div class="grid2">
+<form class="k" id="f" autocomplete="off">
+<p class="krok">Krok 1 ze 2</p><h2>Nová smlouva</h2>
+<label>Šablona<select id="f-sab"></select></label>
+<label>Klient<select id="f-kli"></select></label>
+<label>Nemovitost<select id="f-nem"></select></label>
+<label>Cena (Kč)<input id="f-cena" inputmode="numeric"></label>
+<label id="l-prov">Provize (% z ceny)<input id="f-prov" inputmode="decimal" value="3"></label>
+<label id="l-rez" hidden>Rezervační záloha (Kč)<input id="f-rez" inputmode="numeric" value="100000"></label>
+<label>Platnost odkazu k podpisu<select id="f-plat"><option value="3">3 dny</option><option value="7" selected>7 dní</option><option value="14">14 dní</option></select></label>
+<p class="m" style="margin:0 0 12px">Údaje klienta a nemovitosti se vzaly z adminu. Vpravo vidíte, jak smlouva vyjde. Žlutě je vše, co se vyplnilo samo.</p>
+<button class="o" type="submit" style="width:100%">Odeslat klientovi k podpisu</button>
+</form>
+<div><div class="dok" id="a-nahled"></div></div>
+</div>
+</div>
+
+<div id="a-odeslano" hidden>
+<div class="z" role="status"><b>Odesláno.</b> <span id="o-txt"></span></div>
+<div class="grid2">
+<div class="k"><h3>Co se teď děje</h3>
+<ul class="zamek">
+<li>Klientovi přišel e-mail s odkazem na podpis.</li>
+<li>Odkaz platí <span id="o-plat"></span> a jde použít jen jednou.</li>
+<li>Až klient podepíše, přijde e-mail vám i jemu i s PDF.</li>
+<li>Smlouvu tu vidíte se stavem „Čeká na podpis“.</li>
+</ul>
+<p style="margin:14px 0 0"><button class="p" id="jako-klient">Podívat se, co uvidí klient →</button></p></div>
+<div class="k"><h3>E-mail, který dostal klient</h3>
+<p class="m" style="margin:0 0 6px">Předmět: Smlouva k podpisu, <span id="o-pred"></span></p>
+<p style="margin:0;white-space:pre-line" id="o-mail"></p></div>
+</div>
+</div>
+</main>
+
+<!-- ============ 2. KLIENT ============ -->
+<main class="w" id="v-klient" hidden>
+<div class="tel-obal">
+<div class="tel" aria-label="Telefon klienta">
+<div class="mail" id="mail" role="status"><b>E-mail · sreality-cz.cz</b>Váš ověřovací kód k podpisu smlouvy:<div class="kod" id="mail-kod"></div><span class="m">Kód platí 10 minut.</span></div>
+<div class="tel-top"><img src="logo.svg" alt="RE/MAX"><div><b>Ladislav Kučala</b><span>Smlouva k podpisu</span></div></div>
+
+<div class="tel-obsah" id="k1">
+<p class="krok">Krok 1 ze 3 · přečtení</p>
+<p style="margin:0 0 12px;font-size:15px">Dobrý den, <span id="k-osl"></span>, prosím přečtěte si smlouvu. Dole ji podepíšete prstem.</p>
+<div class="dok" id="k-dok"></div>
+</div>
+<div class="tel-obsah" id="k2" hidden>
+<p class="krok">Krok 2 ze 3 · podpis</p>
+<h3>Podepište se prstem</h3>
+<div class="plocha"><canvas id="pad" aria-label="Pole pro podpis"></canvas><div class="napoveda" id="napoveda">Sem se podepište</div></div>
+<p style="text-align:right;margin:6px 0 14px"><button type="button" id="smazat" style="min-height:34px;padding:4px 12px;font-size:14px">Smazat podpis</button></p>
+<p class="m" style="margin:0">Podpis se připojí ke smlouvě spolu s časem a údaji o zařízení. Nikde jinde se nepoužije.</p>
+</div>
+<div class="tel-obsah" id="k3" hidden>
+<p class="krok">Krok 3 ze 3 · potvrzení</p>
+<h3>Potvrďte kódem z e-mailu</h3>
+<p style="margin:0 0 14px;font-size:15px">Na <b id="k-mail"></b> jsme poslali šestimístný kód. Tím ověříme, že podepisujete opravdu vy.</p>
+<input class="kodpole" id="kod" inputmode="numeric" maxlength="6" placeholder="••••••" aria-label="Ověřovací kód">
+<p class="m" id="kod-chyba" style="color:#a1121f" hidden>Kód nesouhlasí, zkuste to znovu.</p>
+<p class="m" style="margin:10px 0 0">Kód nepřišel? <a href="#" id="znovu">Poslat znovu</a></p>
+</div>
+<div class="tel-obsah" id="k4" hidden style="text-align:center;padding-top:60px">
+<div style="width:72px;height:72px;border-radius:50%;background:#e8f6ec;color:var(--ok);display:grid;place-items:center;font-size:38px;margin:0 auto 16px">✓</div>
+<h3 style="font-size:20px">Hotovo, smlouva je podepsaná</h3>
+<p style="margin:0 0 18px">Kopii v PDF jsme vám poslali na e-mail. Pan Kučala ji dostal také.</p>
+<button class="p" id="k-pdf">Zobrazit podepsanou smlouvu</button>
+</div>
+
+<div class="tel-dole" id="kd1"><label class="chk"><input type="checkbox" id="precteno"> Smlouvu jsem si přečetl/a a souhlasím s ní</label><button class="p" id="d1" disabled style="width:100%">Pokračovat k podpisu</button></div>
+<div class="tel-dole" id="kd2" hidden><button class="p" id="d2" disabled style="width:100%">Podepsat</button></div>
+<div class="tel-dole" id="kd3" hidden><button class="p" id="d3" disabled style="width:100%">Potvrdit a podepsat</button></div>
+</div>
+
+<div class="vedle neti">
+<h2>Takhle to vidí klient</h2>
+<p class="m" style="margin:0 0 10px">Žádná aplikace ani registrace. Klient klikne na odkaz v e-mailu a v telefonu nebo v počítači udělá tři kroky:</p>
+<ol><li>přečte smlouvu a odškrtne souhlas,</li><li>podepíše se prstem nebo myší,</li><li>zadá kód, který mu přišel na e-mail.</li></ol>
+<p class="m">V náhledu kód „přijde“ nahoře v telefonu. Naostro chodí opravdu na e-mail klienta.</p>
+<div class="k" style="margin-top:16px"><h3>Zabezpečení</h3><ul class="zamek">
+<li>Odkaz platí jen jednou a jen omezenou dobu.</li>
+<li>Podpis potvrdí jednorázový kód z e-mailu klienta.</li>
+<li>Ke smlouvě se uloží, kdo, kdy, odkud a z jakého zařízení podepsal.</li>
+<li>PDF dostane digitální otisk, takže by bylo poznat, kdyby ho někdo dodatečně změnil.</li>
+<li>Smlouvy uvidíte jen vy po přihlášení. Ukládají se šifrovaně a zálohují se.</li>
+<li>Všechno běží na vašem webu, údaje klientů nejdou k žádné cizí službě.</li>
+</ul></div>
+</div>
+</div>
+</main>
+
+<!-- ============ 3. HOTOVO ============ -->
+<main class="w" id="v-hotovo" hidden>
+<div class="lista neti"><div><h1 style="margin-bottom:2px">Podepsaná smlouva</h1><div class="m">Takhle vypadá PDF, které dostanete vy i klient. Stejné je uložené v adminu.</div></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><button id="tisk">Vytisknout / uložit PDF</button><button class="p" id="na-seznam">Zpět do adminu</button></div></div>
+<div id="h-prazdno" class="k neti">Zatím nic podepsáno. Projděte krok 2, nebo <a href="#" id="h-ukazka">zobrazte ukázku podepsané smlouvy</a>.</div>
+<div style="max-width:820px;margin:0 auto"><div class="dok" id="h-dok" hidden></div></div>
+</main>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+'use strict';
+var MAKLER={jmeno:'Ladislav Kučala',role:'realitní makléř',kancelar:'RE/MAX 4 You, Lučanská 1515, 438 01 Žatec',tel:'+420 608 684 048',mail:'ladislav.kucala@re-max.cz'};
+var KLIENTI=[
+ {id:1,jmeno:'Jana Nováková',osl:'paní Nováková',nar:'12. 4. 1978',adresa:'Husova 214, 438 01 Žatec',mail:'jana.novakova@example.cz',tel:'+420 731 000 111'},
+ {id:2,jmeno:'Petr Svoboda',osl:'pane Svobodo',nar:'3. 9. 1969',adresa:'Komenského 18, 439 81 Kryry',mail:'petr.svoboda@example.cz',tel:'+420 604 000 222'},
+ {id:3,jmeno:'Marie Dvořáková',osl:'paní Dvořáková',nar:'27. 1. 1985',adresa:'Náměstí 5, 439 82 Vroutek',mail:'marie.dvorakova@example.cz',tel:'+420 777 000 333'}
+];
+var NEM=[
+ {id:'450628',nazev:'Rodinný dům 100 m², Nepomyšl',cena:5500000},
+ {id:'452009',nazev:'Chalupa 154 m², Vroutek',cena:2700000},
+ {id:'440652',nazev:'Byt 3+1, 63 m², Kryry',cena:3180000}
+];
+var SAB=[
+ {id:'zpr',nazev:'Zprostředkovatelská smlouva (výhradní)'},
+ {id:'rez',nazev:'Rezervační smlouva'}
+];
+var SMLOUVY=[
+ {sab:'zpr',kli:2,nem:'440652',stav:'ok',kdy:'9. 12. 2026'},
+ {sab:'rez',kli:3,nem:'452009',stav:'ceka',kdy:'12. 12. 2026'}
+];
+var aktualni=null, podpisData=null, otisk='', kod='', cas=null;
+
+function $(s){return document.querySelector(s)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function Kc(n){return Math.round(n).toLocaleString('cs-CZ')+' Kč'}
+function v(x){return '<span class="vypln">'+esc(x)+'</span>'}
+function dnes(d){d=d||new Date();return d.getDate()+'. '+(d.getMonth()+1)+'. '+d.getFullYear()}
+function toast(t){var e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(function(){e.classList.remove('on')},2600)}
+function kli(id){return KLIENTI.filter(function(k){return k.id==id})[0]}
+function nem(id){return NEM.filter(function(n){return n.id==id})[0]}
+function sab(id){return SAB.filter(function(s){return s.id==id})[0]}
+
+/* ---------- přepínání pohledů ---------- */
+function ukaz(x){
+ ['admin','klient','hotovo'].forEach(function(n){$('#v-'+n).hidden=n!==x});
+ document.querySelectorAll('.kroky button').forEach(function(b){if(b.dataset.v===x)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});
+ if(x==='klient'){if(!aktualni)aktualni=vychozi();klientStart()}
+ if(x==='hotovo')hotovoKresli();
+ window.scrollTo(0,0);
+}
+document.querySelectorAll('.kroky button').forEach(function(b){b.onclick=function(){ukaz(b.dataset.v)}});
+document.querySelectorAll('.neaktivni').forEach(function(a){a.onclick=function(e){e.preventDefault();toast('V náhledu je aktivní jen sekce Smlouvy.')}});
+
+/* ---------- text smlouvy ---------- */
+function smlouva(d,podpis){
+ var k=kli(d.kli),n=nem(d.nem),h='';
+ var strany='<div class="strany"><p><b>'+(d.sab==='zpr'?'Zprostředkovatel':'Zprostředkovatel')+'</b><br>'+esc(MAKLER.jmeno)+', '+esc(MAKLER.role)+'<br>'+esc(MAKLER.kancelar)+'<br>'+esc(MAKLER.tel)+'</p>'+
+  '<p><b>'+(d.sab==='zpr'?'Zájemce (prodávající)':'Zájemce (kupující)')+'</b><br>'+v(k.jmeno)+', nar. '+v(k.nar)+'<br>'+v(k.adresa)+'<br>'+v(k.mail)+', '+v(k.tel)+'</p></div>';
+ if(d.sab==='zpr'){
+  h='<h2>Zprostředkovatelská smlouva</h2><p class="pod">výhradní · č. '+esc(d.cislo)+'</p>'+strany+
+  '<h4>1. Předmět smlouvy</h4><p>Zprostředkovatel se zavazuje vyhledat pro zájemce kupujícího k nemovitosti '+v(n.nazev)+' (ID '+v(n.id)+') a zájemce se zavazuje zaplatit mu za to provizi.</p>'+
+  '<h4>2. Cena</h4><p>Zájemce stanovuje kupní cenu nemovitosti na '+v(Kc(d.cena))+'.</p>'+
+  '<h4>3. Provize</h4><p>Provize činí '+v(String(d.prov).replace('.',',')+' %')+' z kupní ceny, tj. '+v(Kc(d.cena*d.prov/100))+', a je splatná po podpisu kupní smlouvy.</p>'+
+  '<h4>4. Výhradnost a doba trvání</h4><p>Smlouva je výhradní a uzavírá se na dobu 6 měsíců ode dne podpisu.</p>'+
+  '<h4>5. Závěrečná ustanovení</h4><p>Smlouva se uzavírá elektronicky. Smluvní strany souhlasí s podpisem prostým elektronickým podpisem ověřeným kódem zaslaným na e-mail zájemce.</p>';
+ }else{
+  h='<h2>Rezervační smlouva</h2><p class="pod">č. '+esc(d.cislo)+'</p>'+strany+
+  '<h4>1. Předmět rezervace</h4><p>Zprostředkovatel rezervuje pro zájemce nemovitost '+v(n.nazev)+' (ID '+v(n.id)+') za kupní cenu '+v(Kc(d.cena))+'.</p>'+
+  '<h4>2. Rezervační záloha</h4><p>Zájemce složí rezervační zálohu '+v(Kc(d.rez))+' do 5 dnů od podpisu. Záloha se započte na kupní cenu.</p>'+
+  '<h4>3. Doba rezervace</h4><p>Po dobu 30 dnů od složení zálohy nebude nemovitost nabízena jiným zájemcům.</p>'+
+  '<h4>4. Závěrečná ustanovení</h4><p>Smlouva se uzavírá elektronicky. Smluvní strany souhlasí s podpisem prostým elektronickým podpisem ověřeným kódem zaslaným na e-mail zájemce.</p>';
+ }
+ h+='<div class="podpisy"><div class="pp"><div class="cara">'+esc(MAKLER.jmeno)+'<br><span class="m">podepsáno při odeslání, '+esc(d.odeslano||dnes())+'</span></div></div>'+
+  '<div class="pp">'+(podpis?'<img src="'+podpis+'" alt="Podpis klienta">':'')+'<div class="cara">'+esc(k.jmeno)+'<br><span class="m">'+(podpis?'podepsáno elektronicky, '+esc(cas.text):'podpis klienta')+'</span></div></div></div>';
+ return h;
+}
+
+/* ---------- admin ---------- */
+function seznam(){
+ var t='';
+ SMLOUVY.forEach(function(s){var k=kli(s.kli),n=nem(s.nem);
+  t+='<tr><td>'+esc(sab(s.sab).nazev)+'<div class="m">'+esc(s.kdy)+'</div></td><td>'+esc(k.jmeno)+'</td><td>'+esc(n.nazev)+'</td><td>'+
+  (s.stav==='ok'?'<span class="st ok">Podepsáno</span>':'<span class="st ceka">Čeká na podpis</span>')+'</td><td>'+
+  (s.stav==='ok'?'<a href="#" data-pdf="'+(s.moje?'moje':'ukazka')+'">PDF</a>':'<a href="#" data-pripom>Připomenout</a>')+'</td></tr>'});
+ $('#tab').innerHTML=t;
+ document.querySelectorAll('[data-pdf]').forEach(function(a){a.onclick=function(e){e.preventDefault();if(a.dataset.pdf==='ukazka')ukazkovy();ukaz('hotovo')}});
+ document.querySelectorAll('[data-pripom]').forEach(function(a){a.onclick=function(e){e.preventDefault();toast('Klientovi odešla připomínka s odkazem.')}});
+ $('#sablony').innerHTML=SAB.map(function(s){return '<span class="st">'+esc(s.nazev)+'</span>'}).join('')+'<span class="st" style="background:#fff;border:1px dashed #b8c2d3;color:var(--s)">+ vaše další smlouvy ve Wordu</span>';
+}
+function naplnForm(){
+ $('#f-sab').innerHTML=SAB.map(function(s){return '<option value="'+s.id+'">'+esc(s.nazev)+'</option>'}).join('');
+ $('#f-kli').innerHTML=KLIENTI.map(function(k){return '<option value="'+k.id+'">'+esc(k.jmeno)+' · '+esc(k.mail)+'</option>'}).join('');
+ $('#f-nem').innerHTML=NEM.map(function(n){return '<option value="'+n.id+'">'+esc(n.nazev)+'</option>'}).join('');
+ $('#f-cena').value=NEM[0].cena.toLocaleString('cs-CZ');
+}
+function zForm(){
+ return {sab:$('#f-sab').value,kli:+$('#f-kli').value,nem:$('#f-nem').value,
+  cena:+($('#f-cena').value.replace(/\D/g,''))||0,prov:parseFloat($('#f-prov').value.replace(',','.'))||0,
+  rez:+($('#f-rez').value.replace(/\D/g,''))||0,plat:+$('#f-plat').value,cislo:'2026/'+(String(SMLOUVY.length+15).padStart(3,'0'))};
+}
+function nahled(){var d=zForm();$('#l-prov').hidden=d.sab!=='zpr';$('#l-rez').hidden=d.sab!=='rez';$('#a-nahled').innerHTML=smlouva(d)}
+function vychozi(){return {sab:'zpr',kli:1,nem:'450628',cena:5500000,prov:3,rez:100000,plat:7,cislo:'2026/017',odeslano:dnes()}}
+function adminPanel(x){['seznam','nova','odeslano'].forEach(function(n){$('#a-'+n).hidden=n!==x});window.scrollTo(0,0)}
+$('#nova').onclick=function(){adminPanel('nova');nahled()};
+$('#zpet').onclick=function(e){e.preventDefault();adminPanel('seznam')};
+$('#f-nem').onchange=function(){$('#f-cena').value=nem(this.value).cena.toLocaleString('cs-CZ');nahled()};
+['#f-sab','#f-kli','#f-cena','#f-prov','#f-rez','#f-plat'].forEach(function(s){$(s).addEventListener('input',nahled)});
+$('#f').onsubmit=function(e){e.preventDefault();var d=zForm();d.odeslano=dnes();aktualni=d;podpisData=null;
+ var k=kli(d.kli),n=nem(d.nem);
+ SMLOUVY.unshift({sab:d.sab,kli:d.kli,nem:d.nem,stav:'ceka',kdy:dnes(),moje:true});seznam();
+ $('#o-txt').textContent=sab(d.sab).nazev+' odešla na '+k.mail+'.';
+ $('#o-plat').textContent=d.plat+' dní';
+ $('#o-pred').textContent=n.nazev;
+ $('#o-mail').textContent='Dobrý den,\nposílám Vám k podpisu '+sab(d.sab).nazev.toLowerCase().replace(' (výhradní)','')+' k nemovitosti '+n.nazev+'.\n\nSmlouvu si přečtete a podepíšete tady:\n[Podepsat smlouvu]\n\nOdkaz platí '+d.plat+' dní.\n\nS pozdravem\nLadislav Kučala, RE/MAX 4 You\n'+MAKLER.tel;
+ adminPanel('odeslano');
+};
+$('#jako-klient').onclick=function(){ukaz('klient')};
+
+/* ---------- klient ---------- */
+var pad=$('#pad'),ctx,kresli=false,cary=0,posl=null;
+function klientKrok(i){[1,2,3,4].forEach(function(n){$('#k'+n).hidden=n!==i;var d=$('#kd'+n);if(d)d.hidden=n!==i});$('#k'+i).scrollTop=0;if(i===2)padInit()}
+function klientStart(){
+ var k=kli(aktualni.kli);$('#k-osl').textContent=k.osl;$('#k-mail').textContent=k.mail;$('#k-dok').innerHTML=smlouva(aktualni);
+ $('#precteno').checked=false;$('#d1').disabled=true;$('#kod').value='';$('#d3').disabled=true;$('#kod-chyba').hidden=true;
+ klientKrok(podpisData?4:1);
+}
+$('#precteno').onchange=function(){$('#d1').disabled=!this.checked};
+$('#d1').onclick=function(){klientKrok(2)};
+function padInit(){
+ var r=pad.getBoundingClientRect(),q=window.devicePixelRatio||1;pad.width=r.width*q;pad.height=r.height*q;
+ ctx=pad.getContext('2d');ctx.scale(q,q);ctx.lineWidth=2.4;ctx.lineCap='round';ctx.lineJoin='round';ctx.strokeStyle='#14213d';
+ cary=0;$('#d2').disabled=true;$('#napoveda').hidden=false;
+}
+function bod(e){var r=pad.getBoundingClientRect();return {x:e.clientX-r.left,y:e.clientY-r.top}}
+pad.addEventListener('pointerdown',function(e){kresli=true;posl=bod(e);pad.setPointerCapture(e.pointerId);$('#napoveda').hidden=true;e.preventDefault()});
+pad.addEventListener('pointermove',function(e){if(!kresli)return;var b=bod(e);ctx.beginPath();ctx.moveTo(posl.x,posl.y);ctx.lineTo(b.x,b.y);ctx.stroke();posl=b;cary++;if(cary>15)$('#d2').disabled=false;e.preventDefault()});
+['pointerup','pointercancel','pointerleave'].forEach(function(t){pad.addEventListener(t,function(){kresli=false})});
+$('#smazat').onclick=function(){padInit()};
+function posliKod(){kod=String(Math.floor(100000+Math.random()*900000));$('#mail-kod').textContent=kod;var m=$('#mail');m.classList.add('on');clearTimeout(m._t);m._t=setTimeout(function(){m.classList.remove('on')},9000)}
+$('#d2').onclick=function(){podpisData=pad.toDataURL('image/png');klientKrok(3);setTimeout(posliKod,700)};
+$('#znovu').onclick=function(e){e.preventDefault();posliKod()};
+$('#kod').oninput=function(){this.value=this.value.replace(/\D/g,'').slice(0,6);$('#d3').disabled=this.value.length!==6;$('#kod-chyba').hidden=true};
+$('#d3').onclick=function(){
+ if($('#kod').value!==kod){$('#kod-chyba').hidden=false;return}
+ $('#mail').classList.remove('on');
+ var t=new Date();cas={d:t,text:dnes(t)+' v '+t.toLocaleTimeString('cs-CZ',{hour:'2-digit',minute:'2-digit',second:'2-digit'})};
+ spoctiOtisk().then(function(){
+  SMLOUVY.forEach(function(s){if(s.moje&&s.stav==='ceka')s.stav='ok'});seznam();klientKrok(4);
+ });
+};
+$('#k-pdf').onclick=function(){ukaz('hotovo')};
+
+function spoctiOtisk(){
+ var obsah=smlouva(aktualni,podpisData)+'|'+cas.text;
+ if(window.crypto&&crypto.subtle&&window.TextEncoder){
+  return crypto.subtle.digest('SHA-256',new TextEncoder().encode(obsah)).then(function(b){
+   otisk=Array.prototype.map.call(new Uint8Array(b),function(x){return ('0'+x.toString(16)).slice(-2)}).join('')}).catch(function(){otisk='(v náhledu nespočteno)'});
+ }
+ otisk='(v náhledu nespočteno)';return Promise.resolve();
+}
+function zarizeni(){var u=navigator.userAgent,s=/iPhone/.test(u)?'iPhone':/iPad/.test(u)?'iPad':/Android/.test(u)?'Android':/Mac/.test(u)?'Mac':/Windows/.test(u)?'Windows':'počítač';
+ var p=/Edg\//.test(u)?'Edge':/Chrome\//.test(u)?'Chrome':/Firefox\//.test(u)?'Firefox':/Safari\//.test(u)?'Safari':'prohlížeč';return s+', '+p}
+
+/* ---------- hotovo ---------- */
+function ukazkovy(){
+ aktualni={sab:'zpr',kli:2,nem:'440652',cena:3180000,prov:3,rez:0,plat:7,cislo:'2026/014',odeslano:'9. 12. 2026'};
+ var c=document.createElement('canvas');c.width=560;c.height=200;var x=c.getContext('2d');x.strokeStyle='#14213d';x.lineWidth=4;x.lineCap='round';
+ x.beginPath();x.moveTo(40,140);x.bezierCurveTo(70,20,110,40,100,130);x.bezierCurveTo(95,170,150,60,180,110);x.bezierCurveTo(200,150,230,70,260,100);
+ x.bezierCurveTo(290,130,310,80,340,105);x.bezierCurveTo(380,140,420,60,470,90);x.moveTo(60,160);x.lineTo(480,150);x.stroke();
+ podpisData=c.toDataURL();var t=new Date(2026,11,9,18,42,7);cas={d:t,text:'9. 12. 2026 v 18:42:07'};
+ return spoctiOtisk();
+}
+function hotovoKresli(){
+ if(!podpisData){$('#h-prazdno').hidden=false;$('#h-dok').hidden=true;return}
+ var k=kli(aktualni.kli),pl=new Date(cas.d);pl.setDate(pl.getDate()-1);
+ $('#h-prazdno').hidden=true;$('#h-dok').hidden=false;
+ $('#h-dok').innerHTML=smlouva(aktualni,podpisData)+
+ '<div class="stopa"><b>Záznam o elektronickém podpisu</b><dl>'+
+ '<dt>Podepsal</dt><dd>'+esc(k.jmeno)+', '+esc(k.mail)+'</dd>'+
+ '<dt>Odesláno k podpisu</dt><dd>'+esc(aktualni.odeslano)+', odkaz platný '+aktualni.plat+' dní, jednorázový</dd>'+
+ '<dt>Podepsáno</dt><dd>'+esc(cas.text)+'</dd>'+
+ '<dt>Ověření</dt><dd>jednorázový kód zaslaný na '+esc(k.mail)+', zadán správně</dd>'+
+ '<dt>IP adresa</dt><dd>89.24.xxx.xxx (v náhledu smyšlená)</dd>'+
+ '<dt>Zařízení</dt><dd>'+esc(zarizeni())+'</dd>'+
+ '<dt>Otisk dokumentu (SHA-256)</dt><dd class="hash">'+esc(otisk)+'</dd>'+
+ '</dl><p class="m" style="margin:8px 0 0">Prostý elektronický podpis. Při jakékoli dodatečné změně PDF by otisk nesouhlasil.</p></div>';
+}
+$('#h-ukazka').onclick=function(e){e.preventDefault();ukazkovy().then(hotovoKresli)};
+$('#tisk').onclick=function(){if(!podpisData){toast('Nejdřív je potřeba smlouvu podepsat.');return}try{window.print()}catch(e){toast('Tisk v náhledu nejde, naostro se PDF stáhne.')}};
+$('#na-seznam').onclick=function(){adminPanel('seznam');ukaz('admin')};
+
+seznam();naplnForm();
+})();
+</script>
+</body>
+</html>
